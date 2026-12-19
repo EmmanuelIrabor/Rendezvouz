@@ -10,6 +10,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight, faBars , faAngleRight } from "@fortawesome/free-solid-svg-icons";
 import {ArrowUpRightIcon , BroadcastIcon} from "@phosphor-icons/react";
 import { Aurora } from "@/components/aurora";
+import Footer from "@/components/Footer";
 
 
 export default function Loader(){
@@ -112,6 +113,9 @@ export default function Loader(){
        
 
       </section>
+      <Footer/>
+
+     
        </Aurora>
     </>
   );

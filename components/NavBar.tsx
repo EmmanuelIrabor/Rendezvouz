@@ -18,7 +18,7 @@ export default function NavBar() {
             <div><Link href={'../'}><Image src={Logo} className="w-10 h-8" alt="{}"></Image></Link></div>
             <div className="hidden xl:flex gap-10 text-xs font-light ">
              
-             <NavbarItem link="/about" title="About" />
+             <NavbarItem link="/About" title="About" />
             <NavbarItem link="/the-link-up" title="The-link-up" />
             <NavbarItem link="/community" title="Community" />
             <NavbarItem link="/event-calender" title="Event Calender" />
