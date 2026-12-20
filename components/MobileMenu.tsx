@@ -4,7 +4,7 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight,faBars,faGripLines,faEquals,faAngleRight,} from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
-
+import { ROUTES } from "@/lib/config/routes";
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -28,7 +28,7 @@ export default function MobileMenu() {
         </DropdownMenuGroup> */}
         <ul>
               
-             <li><Link className="" href={''}>About</Link></li>
+             <li><Link className="" href={ROUTES.about}>About</Link></li>
              <li><Link className="mt-1" href={''}>The-Link-up</Link></li>
              <li><Link className="mt-1" href={''}>Community</Link></li>
              <li><Link className="mt-1" href={''}>Event Calender</Link></li>

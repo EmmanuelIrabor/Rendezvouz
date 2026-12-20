@@ -8,6 +8,7 @@ import NavbarItem from "./ui/NavBarItem";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight,faBars,faGripLines,faEquals,faAngleRight,} from "@fortawesome/free-solid-svg-icons";
 import MobileMenu from "./MobileMenu";
+import { ROUTES } from "@/lib/config/routes";
 
 export default function NavBar() {
 
@@ -18,7 +19,7 @@ export default function NavBar() {
             <div><Link href={'../'}><Image src={Logo} className="w-10 h-8" alt="{}"></Image></Link></div>
             <div className="hidden xl:flex gap-10 text-xs font-light ">
              
-             <NavbarItem link="/About" title="About" />
+             <NavbarItem link={ROUTES.about} title="About" />
             <NavbarItem link="/the-link-up" title="The-link-up" />
             <NavbarItem link="/community" title="Community" />
             <NavbarItem link="/event-calender" title="Event Calender" />
